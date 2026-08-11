@@ -1,0 +1,15 @@
+{
+  "name": "@chipcrowd/api",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "@chipcrowd/db": "workspace:*",
+    "@chipcrowd/shared": "workspace:*",
+    "drizzle-orm": "^0.44.2",
+    "hono": "^4.9.6"
+  }
+}

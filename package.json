@@ -1,0 +1,12 @@
+{
+  "name": "chipcrowd",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "test": "bun test",
+    "dev:api": "bun run --filter @chipcrowd/api dev",
+    "dev:worker": "bun run --filter @chipcrowd/worker dev",
+    "dev:web": "bun run --filter @chipcrowd/web dev",
+    "db:migrate": "bun run --filter @chipcrowd/db migrate"
+  }
+}
