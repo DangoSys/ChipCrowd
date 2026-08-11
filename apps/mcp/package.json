@@ -1,0 +1,16 @@
+{
+  "name": "@chipcrowd/mcp",
+  "version": "0.0.0",
+  "type": "module",
+  "bin": {
+    "chipcrowd-mcp": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  }
+}

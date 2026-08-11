@@ -6,3 +6,5 @@ dist/
 logs/
 *.log
 .DS_Store
+.superpowers/
+docs/superpowers/
